@@ -117,3 +117,7 @@ This project provided end-to-end exposure to **legged robotics**, combining math
 - More dynamic gaits (trot, pace)
 - ROS integration and simulation in Gazebo
 - Improved mechanical efficiency and weight reduction
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
